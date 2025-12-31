@@ -1,0 +1,36 @@
+Using the scrambled_mnist10000.bin file
+I got the following results for pca_classifier_stats for various values of d:
+
+D:10, accuracy: 0.680000
+D:20, accuracy: 0.700000
+D:30, accuracy: 0.700000
+D:40, accuracy: 0.700000
+D:50, accuracy: 0.700000
+D:60, accuracy: 0.700000
+D:70, accuracy: 0.700000
+D:80, accuracy: 0.700000
+D:90, accuracy: 0.700000
+D:100, accuracy: 0.700000
+D:110, accuracy: 0.700000
+D:120, accuracy: 0.700000 
+D:130, accuracy: 0.700000
+D:140, accuracy: 0.700000
+D:150, accuracy: 0.700000
+D:160, accuracy: 0.700000
+D:170, accuracy: 0.700000
+D:180, accuracy: 0.700000
+D:190, accuracy: 0.700000
+D:200, accuracy: 0.700000
+D:210, accuracy: 0.700000
+D:220, accuracy: 0.700000
+D:230, accuracy: 0.700000
+D:240, accuracy: 0.700000
+D:250, accuracy: 0.700000
+D:260, accuracy: 0.700000
+D:270, accuracy: 0.700000
+D:280, accuracy: 0.700000
+D:290, accuracy: 0.700000
+D:300, accuracy: 0.700000
+
+Except for D = 10, I got the same value of 70% for every other d in the range of 10:300.
+I just could not figure out what I did wrong.

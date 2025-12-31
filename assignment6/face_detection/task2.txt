@@ -1,0 +1,27 @@
+The results when we use the file average_face.png as our template are as follows:
+tp = 29		fp = 339	fn = 36					
+
+
+The results when we use the file average_face_cropped.png as our template are as follows:
+tp = 28		fp = 54		fn = 37
+
+Both the cases are run with same scales and thresholds.
+
+If we were to compare the two results in terms of true positives, then the first case
+edges the second by 1 result. So, we get 1 extra face detected when we use the non-cropped
+image as the template. Consequently, the false negatives will be 1 less for the non-cropped
+image than the cropped one.
+
+However, the area of concern is also the number of false positives that we get. False positives
+mean the number of detected results which do not actually contain a face. Here, the numbers
+are quite contrasting. The first case yields 339 false positives while the second case
+yields only 54. 
+
+So, if the number of false positives was significantly higher but to go along with that, 
+the number of true positives were also a lot higher then we could have gone with the
+average_face.png. But that's not the case here. It produces only 1 extra true positive
+but produces about 6 times more number of false positives. In real world the false positives
+can be misleading. So, if we were to choose the cropped template, then we would lose one
+true positive but will significantly reduce the number of misleading false positive results.
+
+Therefore, based on these test cases, I would go with the average_face_cropped.png as the template.
